@@ -68,30 +68,21 @@ Opening `index.html` directly from the file system won't work, because browsers 
 
 ## Deployment
 
-### Vercel
+### Live
 
-1. Push this folder to its own GitHub repository.
-2. On Vercel choose **Add New → Project** and import the repository. Framework preset: **Other**.
-   Build command and output directory are read from `vercel.json`.
-3. Add the environment variable `API_BASE_URL` with the backend URL, e.g. `https://your-api.onrender.com`.
-4. Deploy. `build-config.sh` writes `config.js` from `API_BASE_URL` during the build.
-5. Add the Vercel URL (e.g. `https://secure-notes-web.vercel.app`) to the backend's `CORS_ORIGINS`.
+| | URL |
+|---|---|
+| Frontend (Vercel) | https://secure-note-front.vercel.app |
+| Backend API (Render) | https://secure-notes-api-oe13.onrender.com |
+| API base path | `/api/v1` |
+| API documentation (Swagger) | https://secure-notes-api-oe13.onrender.com/api-docs |
+| Health check (API + database) | https://secure-notes-api-oe13.onrender.com/api/v1/health |
 
-Or with the CLI:
+**Demo admin login**:
 
-```bash
-npm i -g vercel
-vercel                      # first deploy, links the project
-vercel env add API_BASE_URL # paste the backend URL
-vercel --prod
-```
-
-### Netlify (alternative)
-
-1. **Add new site → Import an existing project** and pick the repository.
-2. Build command: `sh build-config.sh`, publish directory: `.`
-3. Under **Site configuration → Environment variables** add `API_BASE_URL`, then deploy.
-4. Add the Netlify URL to the backend's `CORS_ORIGINS`.
+| Email | Password |
+|---|---|
+| `admin@example.com` | `Admin@12345` |
 
 ## Security notes
 
