@@ -1,0 +1,22 @@
+body { font-family: system-ui, sans-serif; max-width: 960px; margin: 0 auto; padding: 1rem; }
+header { display: flex; gap: 1rem; align-items: center; border-bottom: 1px solid #ccc; padding-bottom: .5rem; }
+#whoami { margin-left: auto; color: #555; }
+.hidden { display: none !important; }
+#message { padding: .5rem; background: #fee; border: 1px solid #c99; }
+#message.ok { background: #efe; border-color: #9c9; }
+#auth-view { display: flex; gap: 2rem; }
+form { display: flex; flex-direction: column; gap: .4rem; margin: 1rem 0; max-width: 480px; }
+nav { display: flex; gap: .4rem; flex-wrap: wrap; margin: 1rem 0; }
+nav button.active { font-weight: bold; }
+table { border-collapse: collapse; width: 100%; }
+td, th { border: 1px solid #ddd; padding: .3rem; text-align: left; vertical-align: top; }
+.pager { display: flex; gap: .5rem; align-items: center; margin: .5rem 0; }
+
+/* Posts: feed on the left, selected author's profile on the right */
+body { max-width: 1200px; }
+.profile-layout { display: grid; grid-template-columns: 3fr 2fr; gap: 1rem; align-items: start; }
+.profile-panel { position: sticky; top: 1rem; border: 1px solid #ddd; border-radius: 6px; padding: .5rem 1rem; background: #fafafa; }
+.profile-panel h2 { margin: .3rem 0 .6rem; font-size: 1.2rem; border-bottom: 1px solid #ddd; padding-bottom: .3rem; }
+.profile-panel h3 { margin: .3rem 0; }
+.muted { color: #777; }
+@media (max-width: 800px) { .profile-layout { grid-template-columns: 1fr; } .profile-panel { position: static; } }
